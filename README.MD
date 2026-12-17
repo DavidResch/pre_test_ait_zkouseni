@@ -5,7 +5,7 @@ Zadání:
 Ve složce `skola` vytvořte čtyři soubory, v každém právě jednu třídu. Známka je samostatná třída, protože kromě hodnoty nese i předmět, váhu, datum, popis a učitele. Pátý soubor `main.py` slouží jen k vyzkoušení.
 
 ```
-skola/
+jmeno_prijmeni/skola/
 ├── znamka.py   # třída Znamka
 ├── ucitel.py   # třída Ucitel
 ├── zak.py      # třída Zak
