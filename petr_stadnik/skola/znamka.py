@@ -2,11 +2,12 @@ from datetime import date
 class Znamka:
 
     def __init__(self, predmet, hodnota, popis, datum, ucitel, vaha=1):
+        if not isinstance(datum, date):
+            raise TypeError("datum musi byt typu date")
         self.predmet = predmet
         self.hodnota = hodnota
         self.popis = popis
-        dd, mm, yy = list(map(int, datum.split('-')))
-        self.datum = date(dd, mm, yy)
+        self.datum = datum
         print(type(self.datum))
         self.ucitel = ucitel
         self.vaha = vaha
